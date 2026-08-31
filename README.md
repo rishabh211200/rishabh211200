@@ -73,14 +73,6 @@ TraceMind brings together telemetry, machine learning, anomaly detection, root-c
 
 ---
 
-## 📊 GitHub
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rishabh211200&show_icons=true&hide_border=true&theme=dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rishabh211200&layout=compact&hide_border=true&theme=dark)
-
----
-
 ## 📫 Connect
 
 - GitHub: [@rishabh211200](https://github.com/rishabh211200)
